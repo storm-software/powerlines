@@ -46,7 +46,7 @@ catalog:
   "@donedeal0/superdiff": ^3.2.0
   "@farmfe/cli": ^1.0.5
   "@farmfe/core": ^1.7.11
-  "@hey-api/openapi-ts": ^0.88.2
+  "@hey-api/openapi-ts": ^0.97.0
   "@jest/pattern": ^30.5.0
   "@jest/reporters": ^30.5.2
   "@jest/schemas": ^30.5.0
