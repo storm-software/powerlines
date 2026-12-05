@@ -227,7 +227,7 @@ catalog:
   rollup: ^4.67.4
   rollup-plugin-typescript2: ^0.36.0
   rspack: ^0.1.1
-  satori: ^0.18.4
+  satori: ^0.33.0
   sharp: ^0.34.5
   shelljs: ^0.10.0
   sherif: ^1.13.0
