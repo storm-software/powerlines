@@ -2,6 +2,17 @@
 
 # Changelog for Powerlines - Plugin Cloudflare
 
+## [0.6.328](https://github.com/storm-software/powerlines/releases/tag/plugin-cloudflare%400.6.328) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-alloy** to **v0.26.318**
+- Updated **plugin-env** to **v0.16.429**
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-pulumi** to **v0.6.323**
+- Updated **plugin-unenv** to **v0.1.671**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.6.327](https://github.com/storm-software/powerlines/releases/tag/plugin-cloudflare%400.6.327) (11/03/2026)
 
 ### Miscellaneous

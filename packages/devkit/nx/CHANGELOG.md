@@ -2,6 +2,12 @@
 
 # Changelog for Powerlines - Nx
 
+## [0.13.260](https://github.com/storm-software/powerlines/releases/tag/nx%400.13.260) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.13.259](https://github.com/storm-software/powerlines/releases/tag/nx%400.13.259) (11/03/2026)
 
 ### Miscellaneous

@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Hey API
 
+## [0.1.636](https://github.com/storm-software/powerlines/releases/tag/plugin-hey-api%400.1.636) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-power-plant** to **v0.1.77**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.635](https://github.com/storm-software/powerlines/releases/tag/plugin-hey-api%400.1.635) (11/03/2026)
 
 ### Miscellaneous

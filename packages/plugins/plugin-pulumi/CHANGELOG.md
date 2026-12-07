@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Pulumi
 
+## [0.6.323](https://github.com/storm-software/powerlines/releases/tag/plugin-pulumi%400.6.323) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.6.322](https://github.com/storm-software/powerlines/releases/tag/plugin-pulumi%400.6.322) (11/03/2026)
 
 ### Miscellaneous

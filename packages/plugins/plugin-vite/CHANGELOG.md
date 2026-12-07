@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Vite
 
+## [0.14.674](https://github.com/storm-software/powerlines/releases/tag/plugin-vite%400.14.674) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **powerlines** to **v0.47.220**
+- Updated **unplugin** to **v0.0.187**
+
 ## [0.14.673](https://github.com/storm-software/powerlines/releases/tag/plugin-vite%400.14.673) (11/03/2026)
 
 ### Miscellaneous

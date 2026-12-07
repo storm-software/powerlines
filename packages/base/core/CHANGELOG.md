@@ -2,6 +2,12 @@
 
 # Changelog for Powerlines - Core
 
+## [0.48.139](https://github.com/storm-software/powerlines/releases/tag/core%400.48.139) (12/07/2026)
+
+### Bug Fixes
+
+- **core:** Resolve issue with bare relative paths in VFS ([9e22a481d](https://github.com/storm-software/powerlines/commit/9e22a481d))
+
 ## [0.48.138](https://github.com/storm-software/powerlines/releases/tag/core%400.48.138) (11/03/2026)
 
 ### Miscellaneous

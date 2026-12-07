@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Unenv
 
+## [0.1.671](https://github.com/storm-software/powerlines/releases/tag/plugin-unenv%400.1.671) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.670](https://github.com/storm-software/powerlines/releases/tag/plugin-unenv%400.1.670) (11/03/2026)
 
 ### Miscellaneous

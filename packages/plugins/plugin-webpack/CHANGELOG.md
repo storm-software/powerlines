@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Webpack
 
+## [0.5.672](https://github.com/storm-software/powerlines/releases/tag/plugin-webpack%400.5.672) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **powerlines** to **v0.47.220**
+- Updated **unplugin** to **v0.0.187**
+
 ## [0.5.671](https://github.com/storm-software/powerlines/releases/tag/plugin-webpack%400.5.671) (11/03/2026)
 
 ### Miscellaneous

@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Nitro
 
+## [0.1.574](https://github.com/storm-software/powerlines/releases/tag/plugin-nitro%400.1.574) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.573](https://github.com/storm-software/powerlines/releases/tag/plugin-nitro%400.1.573) (11/03/2026)
 
 ### Miscellaneous

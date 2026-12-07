@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin ESLint
 
+## [0.8.686](https://github.com/storm-software/powerlines/releases/tag/plugin-eslint%400.8.686) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.8.685](https://github.com/storm-software/powerlines/releases/tag/plugin-eslint%400.8.685) (11/03/2026)
 
 ### Miscellaneous

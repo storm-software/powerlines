@@ -2,6 +2,16 @@
 
 # Changelog for Powerlines - Plugin Nodejs
 
+## [0.1.630](https://github.com/storm-software/powerlines/releases/tag/plugin-nodejs%400.1.630) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-alloy** to **v0.26.318**
+- Updated **plugin-babel** to **v0.13.217**
+- Updated **plugin-env** to **v0.16.429**
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.629](https://github.com/storm-software/powerlines/releases/tag/plugin-nodejs%400.1.629) (11/03/2026)
 
 ### Miscellaneous

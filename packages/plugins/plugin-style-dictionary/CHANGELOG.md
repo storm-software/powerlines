@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Style Dictionary
 
+## [0.3.590](https://github.com/storm-software/powerlines/releases/tag/plugin-style-dictionary%400.3.590) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-power-plant** to **v0.1.77**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.3.589](https://github.com/storm-software/powerlines/releases/tag/plugin-style-dictionary%400.3.589) (11/03/2026)
 
 ### Miscellaneous

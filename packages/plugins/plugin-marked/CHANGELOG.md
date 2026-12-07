@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Marked
 
+## [0.1.647](https://github.com/storm-software/powerlines/releases/tag/plugin-marked%400.1.647) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.646](https://github.com/storm-software/powerlines/releases/tag/plugin-marked%400.1.646) (11/03/2026)
 
 ### Miscellaneous

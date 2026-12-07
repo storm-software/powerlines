@@ -2,6 +2,15 @@
 
 # Changelog for Powerlines - Plugin Prisma
 
+## [0.4.364](https://github.com/storm-software/powerlines/releases/tag/plugin-prisma%400.4.364) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-power-plant** to **v0.1.77**
+- Updated **plugin-pulumi** to **v0.6.323**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.4.363](https://github.com/storm-software/powerlines/releases/tag/plugin-prisma%400.4.363) (11/03/2026)
 
 ### Miscellaneous

@@ -2,6 +2,16 @@
 
 # Changelog for Powerlines - Plugin Power Plant
 
+## [0.1.77](https://github.com/storm-software/powerlines/releases/tag/plugin-power-plant%400.1.77) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **plugin-babel** to **v0.13.217**
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+- Updated **unplugin** to **v0.0.187**
+
 ## [0.1.76](https://github.com/storm-software/powerlines/releases/tag/plugin-power-plant%400.1.76) (11/03/2026)
 
 ### Miscellaneous

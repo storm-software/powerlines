@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Swc
 
+## [0.5.691](https://github.com/storm-software/powerlines/releases/tag/plugin-swc%400.5.691) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.5.690](https://github.com/storm-software/powerlines/releases/tag/plugin-swc%400.5.690) (11/03/2026)
 
 ### Miscellaneous

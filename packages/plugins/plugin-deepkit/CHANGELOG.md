@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Deepkit
 
+## [0.11.564](https://github.com/storm-software/powerlines/releases/tag/plugin-deepkit%400.11.564) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-tsc** to **v0.3.218**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.11.563](https://github.com/storm-software/powerlines/releases/tag/plugin-deepkit%400.11.563) (11/03/2026)
 
 ### Miscellaneous

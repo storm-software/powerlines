@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Typedoc
 
+## [0.10.690](https://github.com/storm-software/powerlines/releases/tag/plugin-typedoc%400.10.690) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.10.689](https://github.com/storm-software/powerlines/releases/tag/plugin-typedoc%400.10.689) (11/03/2026)
 
 ### Miscellaneous

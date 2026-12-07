@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Tsdown
 
+## [0.1.621](https://github.com/storm-software/powerlines/releases/tag/plugin-tsdown%400.1.621) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **powerlines** to **v0.47.220**
+- Updated **unplugin** to **v0.0.187**
+
 ## [0.1.620](https://github.com/storm-software/powerlines/releases/tag/plugin-tsdown%400.1.620) (11/03/2026)
 
 ### Miscellaneous

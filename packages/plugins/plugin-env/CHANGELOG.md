@@ -2,6 +2,18 @@
 
 # Changelog for Powerlines - Plugin Env
 
+## [0.16.429](https://github.com/storm-software/powerlines/releases/tag/plugin-env%400.16.429) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **plugin-alloy** to **v0.26.318**
+- Updated **plugin-automd** to **v0.1.682**
+- Updated **plugin-babel** to **v0.13.217**
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-power-plant** to **v0.1.77**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.16.428](https://github.com/storm-software/powerlines/releases/tag/plugin-env%400.16.428) (11/03/2026)
 
 ### Miscellaneous

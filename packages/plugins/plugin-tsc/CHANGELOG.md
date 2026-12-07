@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Tsc
 
+## [0.3.218](https://github.com/storm-software/powerlines/releases/tag/plugin-tsc%400.3.218) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.3.217](https://github.com/storm-software/powerlines/releases/tag/plugin-tsc%400.3.217) (11/03/2026)
 
 ### Miscellaneous

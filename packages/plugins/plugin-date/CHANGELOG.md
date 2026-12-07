@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Date
 
+## [0.12.773](https://github.com/storm-software/powerlines/releases/tag/plugin-date%400.12.773) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-env** to **v0.16.429**
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.12.772](https://github.com/storm-software/powerlines/releases/tag/plugin-date%400.12.772) (11/03/2026)
 
 ### Miscellaneous

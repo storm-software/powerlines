@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Oxlint
 
+## [0.7.686](https://github.com/storm-software/powerlines/releases/tag/plugin-oxlint%400.7.686) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.7.685](https://github.com/storm-software/powerlines/releases/tag/plugin-oxlint%400.7.685) (11/03/2026)
 
 ### Miscellaneous

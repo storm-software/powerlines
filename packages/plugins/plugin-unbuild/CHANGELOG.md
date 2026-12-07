@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Unbuild
 
+## [0.5.676](https://github.com/storm-software/powerlines/releases/tag/plugin-unbuild%400.5.676) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **powerlines** to **v0.47.220**
+- Updated **unplugin** to **v0.0.187**
+
 ## [0.5.675](https://github.com/storm-software/powerlines/releases/tag/plugin-unbuild%400.5.675) (11/03/2026)
 
 ### Miscellaneous

@@ -2,6 +2,12 @@
 
 # Changelog for Powerlines - Unplugin
 
+## [0.0.187](https://github.com/storm-software/powerlines/releases/tag/unplugin%400.0.187) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+
 ## [0.0.186](https://github.com/storm-software/powerlines/releases/tag/unplugin%400.0.186) (11/03/2026)
 
 ### Miscellaneous

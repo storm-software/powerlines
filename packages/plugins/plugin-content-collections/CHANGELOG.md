@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Content Collections
 
+## [0.1.682](https://github.com/storm-software/powerlines/releases/tag/plugin-content-collections%400.1.682) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.681](https://github.com/storm-software/powerlines/releases/tag/plugin-content-collections%400.1.681) (11/03/2026)
 
 ### Miscellaneous

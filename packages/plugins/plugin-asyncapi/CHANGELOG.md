@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Asyncapi
 
+## [0.1.686](https://github.com/storm-software/powerlines/releases/tag/plugin-asyncapi%400.1.686) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-power-plant** to **v0.1.77**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.685](https://github.com/storm-software/powerlines/releases/tag/plugin-asyncapi%400.1.685) (11/03/2026)
 
 ### Miscellaneous

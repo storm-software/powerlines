@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Openapi
 
+## [0.2.687](https://github.com/storm-software/powerlines/releases/tag/plugin-openapi%400.2.687) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-power-plant** to **v0.1.77**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.2.686](https://github.com/storm-software/powerlines/releases/tag/plugin-openapi%400.2.686) (11/03/2026)
 
 ### Miscellaneous

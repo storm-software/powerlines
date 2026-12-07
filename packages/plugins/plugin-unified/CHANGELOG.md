@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Unified
 
+## [0.1.297](https://github.com/storm-software/powerlines/releases/tag/plugin-unified%400.1.297) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.296](https://github.com/storm-software/powerlines/releases/tag/plugin-unified%400.1.296) (11/03/2026)
 
 ### Miscellaneous

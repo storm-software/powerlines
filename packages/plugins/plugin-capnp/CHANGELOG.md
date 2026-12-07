@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Capnp
 
+## [0.1.685](https://github.com/storm-software/powerlines/releases/tag/plugin-capnp%400.1.685) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.684](https://github.com/storm-software/powerlines/releases/tag/plugin-capnp%400.1.684) (11/03/2026)
 
 ### Miscellaneous

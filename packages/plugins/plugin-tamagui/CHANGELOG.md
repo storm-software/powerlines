@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Tamagui
 
+## [0.1.672](https://github.com/storm-software/powerlines/releases/tag/plugin-tamagui%400.1.672) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-vite** to **v0.14.674**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.671](https://github.com/storm-software/powerlines/releases/tag/plugin-tamagui%400.1.671) (11/03/2026)
 
 ### Miscellaneous

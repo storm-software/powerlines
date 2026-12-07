@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Image Compression
 
+## [0.2.631](https://github.com/storm-software/powerlines/releases/tag/plugin-image-compression%400.2.631) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.2.630](https://github.com/storm-software/powerlines/releases/tag/plugin-image-compression%400.2.630) (11/03/2026)
 
 ### Miscellaneous

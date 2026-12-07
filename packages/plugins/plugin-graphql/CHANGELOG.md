@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Graphql
 
+## [0.1.683](https://github.com/storm-software/powerlines/releases/tag/plugin-graphql%400.1.683) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **plugin-power-plant** to **v0.1.77**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.682](https://github.com/storm-software/powerlines/releases/tag/plugin-graphql%400.1.682) (11/03/2026)
 
 ### Miscellaneous

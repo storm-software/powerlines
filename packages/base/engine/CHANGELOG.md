@@ -2,6 +2,12 @@
 
 # Changelog for Powerlines - Engine
 
+## [0.49.141](https://github.com/storm-software/powerlines/releases/tag/engine%400.49.141) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+
 ## [0.49.140](https://github.com/storm-software/powerlines/releases/tag/engine%400.49.140) (11/03/2026)
 
 ### Miscellaneous

@@ -2,6 +2,15 @@
 
 # Changelog for Powerlines - Plugin Crypto
 
+## [0.10.738](https://github.com/storm-software/powerlines/releases/tag/plugin-crypto%400.10.738) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-alloy** to **v0.26.318**
+- Updated **plugin-env** to **v0.16.429**
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.10.737](https://github.com/storm-software/powerlines/releases/tag/plugin-crypto%400.10.737) (11/03/2026)
 
 ### Miscellaneous

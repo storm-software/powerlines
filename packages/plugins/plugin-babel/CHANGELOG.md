@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Babel
 
+## [0.13.217](https://github.com/storm-software/powerlines/releases/tag/plugin-babel%400.13.217) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.13.216](https://github.com/storm-software/powerlines/releases/tag/plugin-babel%400.13.216) (11/03/2026)
 
 ### Miscellaneous

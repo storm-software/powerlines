@@ -2,6 +2,16 @@
 
 # Changelog for Powerlines - Plugin Open Telemetry
 
+## [0.1.250](https://github.com/storm-software/powerlines/releases/tag/plugin-open-telemetry%400.1.250) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-alloy** to **v0.26.318**
+- Updated **plugin-automd** to **v0.1.682**
+- Updated **plugin-env** to **v0.16.429**
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.249](https://github.com/storm-software/powerlines/releases/tag/plugin-open-telemetry%400.1.249) (11/03/2026)
 
 ### Miscellaneous

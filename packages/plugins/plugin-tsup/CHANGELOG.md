@@ -2,6 +2,14 @@
 
 # Changelog for Powerlines - Plugin Tsup
 
+## [0.12.677](https://github.com/storm-software/powerlines/releases/tag/plugin-tsup%400.12.677) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **core** to **v0.48.139**
+- Updated **powerlines** to **v0.47.220**
+- Updated **unplugin** to **v0.0.187**
+
 ## [0.12.676](https://github.com/storm-software/powerlines/releases/tag/plugin-tsup%400.12.676) (11/03/2026)
 
 ### Miscellaneous

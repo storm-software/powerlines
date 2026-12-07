@@ -2,6 +2,13 @@
 
 # Changelog for Powerlines - Plugin Satori
 
+## [0.1.681](https://github.com/storm-software/powerlines/releases/tag/plugin-satori%400.1.681) (12/07/2026)
+
+### Updated Dependencies
+
+- Updated **plugin-plugin** to **v0.12.633**
+- Updated **powerlines** to **v0.47.220**
+
 ## [0.1.680](https://github.com/storm-software/powerlines/releases/tag/plugin-satori%400.1.680) (11/03/2026)
 
 ### Miscellaneous
