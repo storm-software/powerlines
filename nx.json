@@ -15,7 +15,10 @@
     "groups": {
       "packages": {
         "projects": ["!{name}:cli", "!{name}:monorepo", "!tools/*"],
-        "projectsRelationship": "independent"
+        "projectsRelationship": "independent",
+        "version": {
+          "groupPreVersionCommand": "pnpm build"
+        }
       }
     }
   },
