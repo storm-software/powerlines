@@ -1,1 +1,27 @@
-/nix/store/30f36yhw5hpm2884rkpzwjd1086vl092-mcp.json
+{
+  "mcpServers": {
+    "devenv": {
+      "args": [
+        "mcp"
+      ],
+      "command": "devenv",
+      "env": {
+        "DEVENV_ROOT": "/home/development/repos/powerlines"
+      },
+      "type": "stdio"
+    },
+    "graphify": {
+      "args": [
+        "run",
+        "--with",
+        "graphifyy",
+        "python",
+        "-m",
+        "graphify.serve",
+        "/home/development/repos/powerlines/graphify-out/graph.json"
+      ],
+      "command": "uv",
+      "type": "stdio"
+    }
+  }
+}

@@ -477,6 +477,18 @@ export class VirtualFileSystem implements VirtualFileSystemInterface {
           // Do nothing
         }
 
+        // A bare relative path (for example, `skills`) is treated as a package specifier above, so fall back to the base directories
+        if (!isSetString(result) && !importer) {
+          for (const base of getUnique(paths)) {
+            const candidate = joinPaths(base, path);
+            const { relativeKey, adapter } = this.#getStorage(candidate);
+            if (await adapter.exists(relativeKey)) {
+              result = candidate;
+              break;
+            }
+          }
+        }
+
         // if (!result) {
         //   let index = 0;
         //   do {
@@ -603,6 +615,18 @@ export class VirtualFileSystem implements VirtualFileSystemInterface {
           result = resolveSync(path, { ...options, paths });
         } catch {
           // Do nothing
+        }
+
+        // A bare relative path (for example, `skills`) is treated as a package specifier above, so fall back to the base directories
+        if (!isSetString(result) && !importer) {
+          for (const base of getUnique(paths)) {
+            const candidate = joinPaths(base, path);
+            const { relativeKey, adapter } = this.#getStorage(candidate);
+            if (adapter.existsSync(relativeKey)) {
+              result = candidate;
+              break;
+            }
+          }
         }
 
         // if (!result) {
