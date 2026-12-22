@@ -21,6 +21,7 @@ import { defineTSDownConfig } from "@powerlines/tools-config/tsdown.config";
 const config = defineTSDownConfig({
   name: "unplugin",
   entry: "src/*.ts",
+  clean: true,
   dts: {
     build: true
   }

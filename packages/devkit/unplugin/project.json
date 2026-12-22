@@ -23,10 +23,12 @@
       "dependsOn": ["typecheck", "build-base"],
       "options": {
         "commands": [
+          "pnpm rimraf dist/packages/devkit/unplugin/dist",
           "pnpm copyfiles LICENSE dist/packages/devkit/unplugin",
           "pnpm copyfiles --up=3 ./packages/devkit/unplugin/*.md ./packages/devkit/unplugin/package.json dist/packages/devkit/unplugin",
           "pnpm copyfiles --up=4 \"./packages/devkit/unplugin/dist/**/*\" dist/packages/devkit/unplugin/dist"
-        ]
+        ],
+        "parallel": false
       }
     },
     "nx-release-publish": {
